@@ -3,5 +3,6 @@
   "cssTheme": "Minimal Dracula",
   "baseFontSize": 17,
   "baseFontSizeAction": true,
-  "accentColor": "#88c0d0"
+  "accentColor": "#88c0d0",
+  "showRibbon": true
 }
